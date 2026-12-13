@@ -1,5 +1,5 @@
 {
-  "version": "v1.2.1",
+  "version": "v1.2.2",
   "files": [
     {
       "path": "user_messages/en.lang",
@@ -13,5 +13,5 @@
     }
   ],
   "files_digest": "31275bccef9ab54114d2fee54a66cc920142b672bdfc55986b2c3f6e07e26955",
-  "sig": "+FG1HNt7eXPwG0yA8Z4oBLUX/qZzVXP+KPekZz95+rcsADc2SXoQ+IlOljxNaxngCttNUBMKh2fxK0oQUZ1I+Q=="
+  "sig": "hwpmn/KUXbmOmDcuj4yUUTuI9hBEiU2m0rNnDoJWLYNPv0kCvUs2wGtVZJssdLljO3tkamyua8+wGcxnvquhzQ=="
 }
