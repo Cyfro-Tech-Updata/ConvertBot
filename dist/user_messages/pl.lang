@@ -20,6 +20,7 @@ LOG_ERROR=BŁĄD: {0}
 NO_FOLDER=(brak folderu)
 MAP_INFO=  Rozmiar: {0}  │  Mnożnik: {1}  │  Typ: {2}{3}
 MAP_INFO_UNIT=  │  Jednostka: {0}
+MAP_INFO_ADDR=  Adres: {0}
 LIC_ONLY_ONE_MAP=Bez aktywnej licencji można podejrzeć tylko jedną mapę.
 LIC_REQUIRED=Licencja wymagana do przeglądania kolejnych map.
 LIC_WARNING=UWAGA: Licencja nieaktywna – przeglądanie ograniczone do 1 mapy.

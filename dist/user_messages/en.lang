@@ -20,6 +20,7 @@ LOG_ERROR=ERROR: {0}
 NO_FOLDER=(no folder)
 MAP_INFO=  Size: {0}  │  Factor: {1}  │  Type: {2}{3}
 MAP_INFO_UNIT=  │  Unit: {0}
+MAP_INFO_ADDR=  Address: {0}
 LIC_ONLY_ONE_MAP=Without an active license, only one map can be viewed.
 LIC_REQUIRED=License required to view additional maps.
 LIC_WARNING=WARNING: License inactive – map viewing limited to 1.
